@@ -1,0 +1,9 @@
+.idea/
+.vs/
+cmake-build-*/
+build/
+build-release/
+dist/
+build.local
+CMakeUserPresets.json
+ShortsDrop.zip
